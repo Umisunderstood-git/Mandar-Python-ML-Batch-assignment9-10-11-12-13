@@ -1,0 +1,20 @@
+#write a program that accepts one number and returns that many numbers
+#Out put in the reverse order 
+
+def main():
+    ans=getNum(5)
+    print(ans)
+
+def getNum(number):
+    list=[]
+    list1=[]
+    for i in range(1,number+1):
+        list.append(i)
+    index=len(list)-1
+    for i in range(len(list)):
+        list1.append(list[index])
+        index=index-1
+    return list1
+
+if __name__=="__main__":
+    main()

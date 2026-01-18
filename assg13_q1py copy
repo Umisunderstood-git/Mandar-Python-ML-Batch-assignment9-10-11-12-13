@@ -1,0 +1,12 @@
+#Write a program that accepts len and width of rectangle and returns area
+
+def main():
+    len=int(input("Enter length of rectangle: "))
+    breadth=int(input("Enter breadth of rectangle: "))
+    ans=area(len,breadth)
+    print(ans)
+
+area=lambda len,bread: len*bread
+
+if __name__=="__main__":
+    main()

@@ -1,0 +1,13 @@
+#write a program that returns addition, multiplication and division of 2 numbers
+
+def main():
+    print(mul(6,7))
+
+add=lambda num1,num2: num1+num2
+mul=lambda num1,num2: num1*num2
+div=lambda num1,num2:num1/num2
+
+
+if __name__=="__main__":
+    main()
+
